@@ -3,7 +3,8 @@ import React from 'react'
 import styled from 'styled-components'
 import profimg from 'img/articles/profile/matyas_prof.jpg'
 import { FaEnvelope, FaGithub, FaLinkedin, FaFilePdf } from 'react-icons/fa'
-import CvPdf from '../../static/Matyas_Iras_CV_DS.pdf'
+import { SiTableau } from 'react-icons/si' 
+import CvPdf from '../../static/Matyas_Iras_CV.pdf'
 
 // ────────────────────────────────────────────────────────────────────────────────
 // 1) Wrapper: grid with two columns (text | image), centered & responsive
@@ -171,13 +172,13 @@ export default function Hero() {
           <span className="highlight">Matyas Iras</span>
         </NameLine>
 
+        {/* DS/DA headline */}
         <Tagline>
-          <span className="ds">Data Scientist</span> solving real-world problems with a background in{' '}
+          <span className="ds">Data Scientist / Analyst</span> turning data into decisions, with a background in{' '}
           <span className="bio">Bioinformatics</span>.
         </Tagline>
-
         <Subtext>
-          Turning large-scale data into actionable insights—whether that’s customer behavior or cancer-immunotherapy.
+          Turning large-scale data into actionable insights - whether that’s customer behavior or cancer-immunotherapy.
         </Subtext>
 
         <ContactIcons>
@@ -189,6 +190,10 @@ export default function Hero() {
           </a>
           <a href="https://www.linkedin.com/in/matyas-iras-759b0524b" target="_blank" rel="noreferrer" title="LinkedIn">
             <FaLinkedin />
+          </a>
+          {/* Tableau Public button — replace URL with your profile/workbook */}
+          <a href="https://public.tableau.com/app/profile/matyas.iras/vizzes" target="_blank" rel="noreferrer" title="Tableau Public">
+            <SiTableau />
           </a>
           <a href={CvPdf} target="_blank" rel="noreferrer" title="Download CV">
             <FaFilePdf />

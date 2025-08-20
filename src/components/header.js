@@ -115,7 +115,7 @@ export default function Header({ fixed = false }) {
     <HeaderWrapper fixed={fixed}>
       <Brand>
         <h1>Matyas Iras</h1>
-        <span>Bioinformatics & Data Science</span>
+        <span>Bioinformatics · Data Science · Analytics</span>
       </Brand>
 
       <NavLinks>

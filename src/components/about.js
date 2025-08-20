@@ -53,24 +53,36 @@ const About = () => (
           Data is everywhere. I turn it into something useful!
         </Big>
         <p>
-          These days, whether you work in healthcare, tech, marketing, or finance, 
-          we’re all surrounded by an overwhelming amount of data. But having the data is just the beginning; the real challenge 
-          is transforming it into insights that drive decisions. 
-          That’s the beauty of data science, a messy spreadsheet or a string of measurements might seem meaningless on its own, but with the right approach (and a bit of curiosity),
-          it can spark breakthroughs in drug development, shape smarter marketing decisions, or detect subtle financial shifts before anyone else.
+          These days, whether you work in healthcare, tech, marketing, or finance, we’re all
+          surrounded by an overwhelming amount of data. But having the data is just the beginning;
+          the real challenge is transforming it into insights that drive decisions. That’s the beauty
+          of data science and analytics: a messy spreadsheet or a string of measurements might seem meaningless 
+          on its own, but with the right approach (and a bit of curiosity), it can spark 
+          breakthroughs in drug development, shape smarter marketing decisions, or detect
+          subtle financial shifts before anyone else.
         </p>
+
         <p>
-          Over the past few years, I’ve applied data science in diverse settings—from neuroscience and cancer 
-          research to mood prediction, recommendation systems, and epigenetic analysis. I’ve built pipelines 
-          and models that turn complex data into clear insight. Working in research taught me to be 
-          comfortable thinking independently while also being fully immersed in collaborative teamwork—switching 
-          between deep focus and open discussion as the project demands. I’m not just used to working with people 
-          from different backgrounds; I’m a strong believer in it. In my experience, interdisciplinary teams—where 
-          people bring different perspectives, experiences, and ways of thinking—often lead to the most creative and impactful solutions.
+          Over the past few years, I’ve applied data science in diverse settings, from neuroscience and
+          cancer research to mood prediction, recommendation systems, and epigenetic analysis. I build
+          pipelines and models that turn complex data into clear insight. Working in research taught me to be comfortable 
+        thinking independently while also being fully immersed in collaborative teamwork — switching between deep 
+        focus and open discussion as the project demands. I’m not just used to working with people from different 
+        backgrounds; I’m a strong believer in it. In my experience, interdisciplinary teams where people bring different
+         perspectives, experiences, and ways of thinking, often lead to the most creative and impactful solutions.
         </p>
+
         <p>
-          While I love working in biology-related fields, I’m now eager to take on new challenges, whether that’s in tech, business, software, or consulting. I’m equally curious about how companies make decisions, how tools are built, and how innovation happens outside the lab.
-          I see data science as a flexible and powerful craft, and I’m excited to apply it in new contexts, work across disciplines, and keep learning as I go.
+          Alongside ML, I do the classic analyst work too: writing SQL for ad-hoc questions, building
+          Tableau dashboards around KPIs, and turning results into recommendations stakeholders can use.
+        </p>
+
+        <p>
+          While I love working in biology-related fields, I’m now eager to take on new challenges,
+           whether that’s in tech, business, software, or consulting. I’m equally curious about how 
+           companies make decisions, how tools are built, and how innovation happens outside the lab. 
+           I see data science and analytics as a flexible and powerful craft, and I’m excited to apply it in new contexts, 
+           work across disciplines, and keep learning as I go.
         </p>
         <CVButton href="/Matyas_Iras_CV.pdf" target="_blank" rel="noreferrer">
           Download my CV
