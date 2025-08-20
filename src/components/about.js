@@ -72,7 +72,7 @@ const About = () => (
           While I love working in biology-related fields, I’m now eager to take on new challenges, whether that’s in tech, business, software, or consulting. I’m equally curious about how companies make decisions, how tools are built, and how innovation happens outside the lab.
           I see data science as a flexible and powerful craft, and I’m excited to apply it in new contexts, work across disciplines, and keep learning as I go.
         </p>
-        <CVButton href="/Matyas_Iras_CV_DS.pdf" target="_blank" rel="noreferrer">
+        <CVButton href="/Matyas_Iras_CV.pdf" target="_blank" rel="noreferrer">
           Download my CV
         </CVButton>
       </Fragment>
